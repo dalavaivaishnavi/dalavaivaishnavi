@@ -2,7 +2,7 @@
 
 <!-- ═════════════════════════════════ HEADER ═════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=200&section=header&text=Dalavai%20Vaishnavi&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=36&desc=AI%2FML%20%7C%20Software%20Development%20%7C%20Full-Stack&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=200&section=header&text=Dalavai%20Vaishnavi&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=36&desc=AI%2FML%20%7C%20Software%20Development%20%7C%20Full-Stack&descAlignY=58&descSize=18" width="100%"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=AI%2FML+Student+%40+CMRIT;Aspiring+AI%2FML+Engineer;Full-Stack+Developer+in+Progress;Building+Practical+Projects;Learning+%7C+Building+%7C+Growing" />
 
@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:dalavai.aiml24@cmrit.ac.in">
+<a href="mailto:vaishnavidalavai9@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
 
@@ -245,36 +245,6 @@ managing traditional servers.
 
 ---
 
-# 👩‍💻 Technical Activities
-
-### 🥷 Coding Ninjas Technical Club
-
-Member of the **Event Management Team**, contributing to technical club activities and event organization.
-
-### 🎭 Spardha 2025
-
-Volunteered at the **Spardha 2025** cultural fest.
-
-### 🤝 Advaya Educational & Charitable Trust
-
-Completed a volunteering internship contributing to **educational and children's activities**.
-
----
-
-# 📚 Currently Learning
-
-<div align="center">
-
-|         🤖 AI/ML        |      💻 DSA     |  🌐 Full-Stack  |    ☁️ Cloud    |
-| :---------------------: | :-------------: | :-------------: | :------------: |
-| Artificial Intelligence | Data Structures | Web Development |       AWS      |
-|     Machine Learning    |    Algorithms   |     React.js    |   Serverless   |
-|      Generative AI      | Problem Solving |     Node.js     | Cloud Services |
-
-</div>
-
----
-
 # 🎯 Career Objective
 
 > Motivated Artificial Intelligence and Machine Learning student seeking opportunities
@@ -319,8 +289,8 @@ Completed a volunteering internship contributing to **educational and children's
 <img src="https://img.shields.io/badge/LeetCode-enQCf0acaR-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<a href="mailto:dalavai.aiml24@cmrit.ac.in">
-<img src="https://img.shields.io/badge/Email-dalavai.aiml24%40cmrit.ac.in-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:vaishnavidalavai9@gmail.com">
+<img src="https://img.shields.io/badge/Email-vaishnavidalavai9%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
@@ -335,4 +305,4 @@ Completed a volunteering internship contributing to **educational and children's
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=120&section=footer" width="100%"/>
