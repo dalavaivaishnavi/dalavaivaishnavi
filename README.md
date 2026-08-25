@@ -26,8 +26,6 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=dalavaivaishnavi&style=flat-square&color=F5C400&label=Profile+Views"/>
-
 </div>
 
 ---
@@ -256,9 +254,9 @@ managing traditional servers.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=dalavaivaishnavi&show_icons=true&theme=dark&title_color=F5C400&icon_color=F5C400&text_color=FFFFFF&bg_color=000000&hide_border=true&count_private=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=dalavaivaishnavi&show_icons=true&hide_border=true&bg_color=000000&title_color=F5C400&icon_color=F5C400&text_color=FFFFFF&include_all_commits=true&count_private=true" width="48%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dalavaivaishnavi&layout=compact&theme=dark&title_color=F5C400&text_color=FFFFFF&bg_color=000000&hide_border=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dalavaivaishnavi&layout=compact&hide_border=true&bg_color=000000&title_color=F5C400&text_color=FFFFFF&langs_count=8" width="40%"/>
 
 </div>
 
@@ -266,7 +264,7 @@ managing traditional servers.
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dalavaivaishnavi&theme=dark&background=000000&ring=F5C400&fire=FFD700&currStreakLabel=F5C400&sideLabels=FFFFFF&dates=FFFFFF&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=dalavaishnavi&theme=dark&background=000000&border=000000&ring=F5C400&fire=FFD700&currStreakLabel=F5C400&sideLabels=F5C400&dates=FFFFFF" width="70%"/>
 
 </div>
 
