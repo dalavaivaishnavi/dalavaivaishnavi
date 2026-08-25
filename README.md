@@ -2,9 +2,9 @@
 
 <!-- ═════════════════════════════════ HEADER ═════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=200&section=header&text=Dalavai%20Vaishnavi&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=36&desc=AI%2FML%20%7C%20Software%20Development%20%7C%20Full-Stack&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:171717,75:F5C400,100:FFD700&height=220&section=header&text=Dalavai%20Vaishnavi&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=Artificial%20Intelligence%20And%20Machine%20Learning&descAlignY=58&descSize=19" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=AI%2FML+Student+%40+CMRIT;Aspiring+AI%2FML+Engineer;Full-Stack+Developer+in+Progress;Building+Practical+Projects;Learning+%7C+Building+%7C+Growing" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F5C400&center=true&vCenter=true&width=700&lines=AI%2FML+Student+%40+CMRIT;Aspiring+AI%2FML+Engineer;Building+Practical+Projects;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Growing" />
 
 <br>
 
@@ -13,11 +13,11 @@
 </a>
 
 <a href="mailto:vaishnavidalavai9@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact-F5C400?style=flat-square&logo=gmail&logoColor=black"/>
 </a>
 
 <a href="https://leetcode.com/u/enQCf0acaR/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-Profile-F5C400?style=flat-square&logo=leetcode&logoColor=black"/>
 </a>
 
 <a href="https://github.com/dalavaivaishnavi">
@@ -26,7 +26,7 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=dalavaivaishnavi&style=flat-square&color=58A6FF&label=Profile+Views"/>
+<img src="https://komarev.com/ghpvc/?username=dalavaivaishnavi&style=flat-square&color=F5C400&label=Profile+Views"/>
 
 </div>
 
@@ -36,16 +36,15 @@
 
 I'm **Dalavai Vaishnavi**, a B.E. student specializing in **Artificial Intelligence & Machine Learning** at **CMR Institute of Technology, Bengaluru**.
 
-I'm interested in **AI/ML, software development, full-stack development, and data-driven problem solving**. I enjoy learning by building practical applications and exploring technologies across web development, databases, cloud, and IoT.
+I'm interested in **AI/ML and data-driven problem solving**. I enjoy learning by building practical applications and exploring technologies across web development, databases, cloud, and IoT.
 
-* 🎓 **B.E. — Artificial Intelligence & Machine Learning**
-* 🏫 **CMR Institute of Technology, Bengaluru**
-* 📊 **CGPA: 8.03**
-* 📅 **2028 — Pursuing**
-* 🤖 Interested in **Artificial Intelligence & Machine Learning**
-* 🌐 Interested in **Full-Stack Development**
-* ☁️ Exploring **Cloud & Serverless Development**
-* 💻 Strengthening **Programming, DSA & Problem Solving**
+- 🎓 **B.E. — Artificial Intelligence & Machine Learning**
+- 🏫 **CMR Institute of Technology, Bengaluru**
+- 📊 **CGPA: 8.03**
+- 📅 **2028 — Pursuing**
+- 🤖 Interested in **Artificial Intelligence & Machine Learning**
+- 💡 Passionate about **practical problem solving**
+- 🌱 Continuously learning and building new projects
 
 ---
 
@@ -185,16 +184,16 @@ managing traditional servers.
 
 ### 🌐 Web Development Intern — InAmigos Foundation
 
-* Developed an NGO awareness webpage using **HTML and CSS**
-* Created a clean and responsive layout highlighting the organization's projects and social impact
-* Implemented clear calls-to-action for volunteering and support
+- Developed an NGO awareness webpage using **HTML and CSS**
+- Created a clean and responsive layout highlighting the organization's projects and social impact
+- Implemented clear calls-to-action for volunteering and support
 
 ### ⚙️ ServiceNow Virtual Internship
 
-* Gained hands-on knowledge of the **ServiceNow platform**
-* Worked with workflows and **IT service management concepts**
-* Configured applications, forms, tables and workflows
-* Worked on practical tasks involving automation, data management and platform customization
+- Gained hands-on knowledge of the **ServiceNow platform**
+- Worked with workflows and **IT service management concepts**
+- Configured applications, forms, tables and workflows
+- Worked on practical tasks involving automation, data management and platform customization
 
 ---
 
@@ -248,8 +247,8 @@ managing traditional servers.
 # 🎯 Career Objective
 
 > Motivated Artificial Intelligence and Machine Learning student seeking opportunities
-> to apply technical skills in AI/ML, software development and data-driven problem
-> solving while continuously learning and building innovative, practical solutions.
+> to apply technical skills in AI/ML and data-driven problem solving while continuously
+> learning and developing innovative, practical solutions.
 
 ---
 
@@ -257,9 +256,9 @@ managing traditional servers.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=dalavaivaishnavi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=dalavaivaishnavi&show_icons=true&theme=dark&title_color=F5C400&icon_color=F5C400&text_color=FFFFFF&bg_color=000000&hide_border=true&count_private=true" height="170"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dalavaivaishnavi&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dalavaivaishnavi&layout=compact&theme=dark&title_color=F5C400&text_color=FFFFFF&bg_color=000000&hide_border=true" height="170"/>
 
 </div>
 
@@ -267,7 +266,7 @@ managing traditional servers.
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dalavaivaishnavi&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=dalavaivaishnavi&theme=dark&background=000000&ring=F5C400&fire=FFD700&currStreakLabel=F5C400&sideLabels=FFFFFF&dates=FFFFFF&hide_border=true" />
 
 </div>
 
@@ -278,19 +277,19 @@ managing traditional servers.
 <div align="center">
 
 <a href="https://github.com/dalavaivaishnavi">
-<img src="https://img.shields.io/badge/GitHub-dalavaivaishnavi-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-dalavaivaishnavi-000000?style=for-the-badge&logo=github&logoColor=F5C400"/>
 </a>
 
 <a href="https://www.linkedin.com/in/dalavai-vaishnavi">
-<img src="https://img.shields.io/badge/LinkedIn-Dalavai%20Vaishnavi-0077B5?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Dalavai%20Vaishnavi-000000?style=for-the-badge&logo=linkedin&logoColor=F5C400"/>
 </a>
 
 <a href="https://leetcode.com/u/enQCf0acaR/">
-<img src="https://img.shields.io/badge/LeetCode-enQCf0acaR-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-enQCf0acaR-000000?style=for-the-badge&logo=leetcode&logoColor=F5C400"/>
 </a>
 
 <a href="mailto:vaishnavidalavai9@gmail.com">
-<img src="https://img.shields.io/badge/Email-vaishnavidalavai9%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-vaishnavidalavai9%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=F5C400"/>
 </a>
 
 </div>
@@ -299,10 +298,10 @@ managing traditional servers.
 
 <div align="center">
 
-### 🌱 Learn. Build. Experiment. Improve.
+### 🖤💛 Learn. Build. Experiment. Improve.
 
 **Thanks for visiting my profile! ⭐**
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:171717,75:F5C400,100:FFD700&height=120&section=footer" width="100%"/>
