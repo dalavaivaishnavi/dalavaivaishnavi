@@ -254,17 +254,21 @@ managing traditional servers.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=dalavaivaishnavi&show_icons=true&hide_border=true&bg_color=000000&title_color=F5C400&icon_color=F5C400&text_color=FFFFFF&include_all_commits=true&count_private=true" width="48%"/>
+<a href="https://github.com/dalavaivaishnavi">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dalavaivaishnavi&layout=compact&hide_border=true&bg_color=000000&title_color=F5C400&text_color=FFFFFF&langs_count=8" width="40%"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=dalavaivaishnavi&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=F5C400&icon_color=F5C400&text_color=FFFFFF&include_all_commits=true&count_private=false" width="48%" alt="GitHub Stats"/>
 
-</div>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dalavaivaishnavi&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=F5C400&text_color=FFFFFF&langs_count=8&count_private=false" width="40%" alt="Top Languages"/>
 
-<br>
+</a>
 
-<div align="center">
+<br><br>
 
-<img src="https://streak-stats.demolab.com?user=dalavaivaishnavi&theme=dark&background=000000&border=000000&ring=F5C400&fire=FFD700&currStreakLabel=F5C400&sideLabels=F5C400&dates=FFFFFF" width="70%"/>
+<a href="https://github.com/dalavaivaishnavi">
+
+<img src="https://streak-stats.demolab.com/?user=dalavaivaishnavi&theme=dark&hide_border=true&background=000000&ring=F5C400&fire=FFD700&currStreakLabel=F5C400&sideLabels=F5C400&dates=FFFFFF" width="70%" alt="GitHub Streak"/>
+
+</a>
 
 </div>
 
