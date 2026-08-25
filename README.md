@@ -92,6 +92,64 @@ I'm interested in **AI/ML and data-driven problem solving**. I enjoy learning by
 <th>🔗</th>
 </tr>
 
+<!-- ═════════════════ SOFTWARE PROJECTS ═════════════════ -->
+
+<tr>
+<td><b>💰 Expense Tracker</b></td>
+<td>
+Web-based personal finance management application for tracking
+income and expenses, category-wise transactions, dashboards and
+spending summaries. Supabase is used for authentication and cloud storage.
+</td>
+<td>
+<code>HTML</code><br>
+<code>CSS</code><br>
+<code>JavaScript</code><br>
+<code>Supabase</code>
+</td>
+<td>
+<a href="https://github.com/dalavaivaishnavi/Expense-Tracker">→ Repo</a>
+</td>
+</tr>
+
+<tr>
+<td><b>📄 ResumeForge</b></td>
+<td>
+Responsive web-based resume builder with customizable sections,
+dynamic resume creation, real-time preview and Supabase-backed
+data storage. Users can create and manage professional resumes.
+</td>
+<td>
+<code>HTML</code><br>
+<code>CSS</code><br>
+<code>JavaScript</code><br>
+<code>Supabase</code>
+</td>
+<td>
+<a href="https://github.com/dalavaivaishnavi/ResumeForge">→ Repo</a>
+</td>
+</tr>
+
+<tr>
+<td><b>☁️ Serverless Task Manager</b></td>
+<td>
+Serverless task management application allowing users to create,
+update, delete and manage tasks using AWS services without
+managing traditional servers.
+</td>
+<td>
+<code>AWS Lambda</code><br>
+<code>API Gateway</code><br>
+<code>DynamoDB</code><br>
+<code>S3</code>
+</td>
+<td>
+<a href="https://github.com/dalavaivaishnavi/serverless-task-list-app">→ Repo</a>
+</td>
+</tr>
+
+<!-- ═════════════════ HARDWARE PROJECTS ═════════════════ -->
+
 <tr>
 <td><b>🚨 Theft Alarm System</b></td>
 <td>
@@ -120,58 +178,6 @@ microcontroller modules with real-time fault alerts.
 <code>IoT</code>
 </td>
 <td>—</td>
-</tr>
-
-<tr>
-<td><b>💰 Expense Tracker</b></td>
-<td>
-Web-based personal finance management application for tracking
-income and expenses, category-wise transactions, dashboards and
-spending summaries. Supabase is used for authentication and cloud storage.
-</td>
-<td>
-<code>HTML</code><br>
-<code>CSS</code><br>
-<code>JavaScript</code><br>
-<code>Supabase</code>
-</td>
-<td>
-<a href="https://github.com/dalavaivaishnavi/Expense-Tracker">→ Repo</a>
-</td>
-</tr>
-
-<tr>
-<td><b>📄 ResumeForge</b></td>
-<td>
-Responsive web-based resume builder with customizable sections,
-dynamic resume creation, real-time preview and Supabase-backed
-data storage. Users can generate and download professional resumes.
-</td>
-<td>
-<code>HTML</code><br>
-<code>Supabase</code>
-</td>
-<td>
-<a href="https://github.com/dalavaivaishnavi/ResumeForge">→ Repo</a>
-</td>
-</tr>
-
-<tr>
-<td><b>☁️ Serverless Task Manager</b></td>
-<td>
-Serverless task management application allowing users to create,
-update, delete and manage tasks using AWS services without
-managing traditional servers.
-</td>
-<td>
-<code>AWS Lambda</code><br>
-<code>API Gateway</code><br>
-<code>DynamoDB</code><br>
-<code>S3</code>
-</td>
-<td>
-<a href="https://github.com/dalavaivaishnavi/serverless-task-list-app">→ Repo</a>
-</td>
 </tr>
 
 </table>
