@@ -264,7 +264,7 @@ managing traditional servers.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=dalavaishnavi&theme=dark&background=000000&border=000000&ring=F5C400&fire=FFD700&currStreakLabel=F5C400&sideLabels=F5C400&dates=FFFFFF" width="70%"/>
+<img src="https://streak-stats.demolab.com?user=dalavaivaishnavi&theme=dark&background=000000&border=000000&ring=F5C400&fire=FFD700&currStreakLabel=F5C400&sideLabels=F5C400&dates=FFFFFF" width="70%"/>
 
 </div>
 
