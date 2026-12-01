@@ -1,128 +1,271 @@
-<!-- ================================================= -->
-<!--             VAISHNAVI - NEON GALAXY README        -->
-<!-- ================================================= -->
+<!-- =============== HEADER =============== -->
 
 <div align="center">
 
-<!-- NEON HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:4c1d95,100:c084fc&height=200&section=header&text=Dalavai%20Vaishnavi&fontSize=70&fontColor=e9d5ff&animation=twinkling&fontAlignY=40" width="100%" alt="Neon Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:FFC000,100:FFFF00&height=220&section=header&text=VAISHNAVI&fontSize=65&fontColor=000000&animation=twinkling&fontAlignY=38&desc=AI%20%26%20ML%20STUDENT%20%7C%20DEVELOPER%20%7C%20DREAMER&descAlignY=58&descSize=17&descColor=000000" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=19&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Universe+%F0%9F%8C%8C;Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Ideas+Into+Reality+%F0%9F%9A%80;Code+Create+Innovate+Repeat+%E2%9C%A8"/>
 
 <br/>
 
-<!-- NEON LAPTOP GIF -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="350" alt="Neon Coding" />
-
-<br/>
-
-### 🌙 About Me
-
-I'm an **AIML Undergraduate** at **CMR Institute of Technology**, passionate about exploring technology and building meaningful projects. I love turning complex programming concepts into working software. 
-
-Currently diving deep into **Generative AI**, **Quantum Computing**, and **Web Development**. Always curious, always creating.
-
-<br/>
-
-<img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence%20%26%20ML-8b5cf6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Mindset-Code%20%2B%20Build%20%2B%20Learn-c084fc?style=for-the-badge" />
+**✦ Somewhere between imagination and implementation ✦**
 
 </div>
 
 ---
 
-### 🛠 Tech Stack
+<!-- =============== ABOUT ME =============== -->
 
-**💻 Languages & Markup**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css&theme=dark" />
+## 🌙 ABOUT ME
 
-**⚙️ Frameworks & Development**
-<br/>
+Hey there! I'm **Dalavai Vaishnavi** ✨
+
+I'm an Artificial Intelligence and Machine Learning undergraduate at **CMR Institute of Technology**, passionate about exploring technology and building meaningful projects.
+
+- 🎓 Pursuing B.E. in Artificial Intelligence & Machine Learning.
+- 🤖 Exploring AI, Machine Learning and Generative AI.
+- 💻 Building projects to turn ideas into reality.
+- 🚀 Participating in hackathons and exploring emerging technologies.
+- 🌱 Learning something new every day.
+- ✨ Always curious. Always creating.
+
+<div align="center">
+
+*"Dream beyond boundaries. Build beyond imagination."* 🌌
+
+</div>
+
+---
+
+<!-- =============== TECH STACK =============== -->
+
+## 🪐 TECH STACK & TECHNOLOGIES
+
+### 💻 Programming Languages
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css&theme=dark" />
+
+</div>
+
+### ⚙️ Frameworks & Development
+
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,flask,tailwind&theme=dark" />
 
-**🗄️ Databases & Cloud**
-<br/>
+</div>
+
+### 🗄️ Databases & Cloud
+
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,firebase,aws&theme=dark" />
 
-**🔧 Developer Tools**
-<br/>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,postman,arduino,figma&theme=dark" />
+</div>
+
+### 🔧 Developer Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,arduino,figma&theme=dark" />
+
+</div>
 
 ---
 
-### 🚀 Top 4 Featured Projects
+<!-- =============== PROJECTS =============== -->
 
-| Project | Tech Stack | Repository Link |
-| :--- | :--- | :---: |
-| **⚛️ EV Quantum Charging Optimizer** | Python · Quantum AI · QAOA | [<img src="https://img.shields.io/badge/View_Repo-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/dalavaivaishnavi/EV-Quantum-Charging-Optimizer) |
-| **🔔 Job Alert Bot** | Python · Automation | [<img src="https://img.shields.io/badge/View_Repo-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/dalavaivaishnavi/Job-Alert-Bot) |
-| **☁️ Serverless Task Manager** | AWS · Lambda · DynamoDB | [<img src="https://img.shields.io/badge/View_Repo-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/dalavaivaishnavi/Serverless-Task-Manager) |
-| **🚗 Autonomous Self-Driving Car** | Python · AI/ML | [<img src="https://img.shields.io/badge/View_Repo-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/dalavaivaishnavi/Autonomous-Self-Driving-Car-IT-System) |
+## 🚀 FEATURED PROJECTS
 
-<br/>
+<div align="center">
+
+<table width="100%">
+<tr>
+<th bgcolor="#FFD700" style="color: #000000;">PROJECT</th>
+<th bgcolor="#FFD700" style="color: #000000;">DESCRIPTION & TECHNOLOGIES</th>
+<th bgcolor="#FFD700" style="color: #000000;">REPOSITORY</th>
+</tr>
+
+<tr>
+<td bgcolor="#000000" align="center">
+<h3>⚛️ EV Quantum Charging Optimizer</h3>
+</td>
+<td bgcolor="#111111">
+AI-powered EV charging optimization using load forecasting, QUBO and QAOA to improve charging schedules.
+
+<br/><br/>
+<img src="https://img.shields.io/badge/Python-FFD700?style=flat-square&logo=python&logoColor=black"/>
+<img src="https://img.shields.io/badge/Quantum_AI-FFC000?style=flat-square&logoColor=black"/>
+<img src="https://img.shields.io/badge/QAOA-FFFF00?style=flat-square&logoColor=black"/>
+</td>
+<td bgcolor="#000000" align="center">
+<a href="https://github.com/dalavaivaishnavi/EV-Quantum-Charging-Optimizer">
+<img src="https://img.shields.io/badge/VIEW_REPO-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</td>
+</tr>
+
+<tr>
+<td bgcolor="#000000" align="center">
+<h3>🔔 Job Alert Bot</h3>
+</td>
+<td bgcolor="#111111">
+An automated job notification system designed to help users discover relevant job opportunities.
+
+<br/><br/>
+<img src="https://img.shields.io/badge/Python-FFD700?style=flat-square&logo=python&logoColor=black"/>
+<img src="https://img.shields.io/badge/Automation-FFC000?style=flat-square&logoColor=black"/>
+</td>
+<td bgcolor="#000000" align="center">
+<a href="https://github.com/dalavaivaishnavi/Job-Alert-Bot">
+<img src="https://img.shields.io/badge/VIEW_REPO-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</td>
+</tr>
+
+<tr>
+<td bgcolor="#000000" align="center">
+<h3>☁️ Serverless Task Manager</h3>
+</td>
+<td bgcolor="#111111">
+A serverless task management application built to manage tasks efficiently using AWS cloud services.
+
+<br/><br/>
+<img src="https://img.shields.io/badge/AWS-FFD700?style=flat-square&logo=amazonaws&logoColor=black"/>
+<img src="https://img.shields.io/badge/Lambda-FFC000?style=flat-square&logoColor=black"/>
+<img src="https://img.shields.io/badge/DynamoDB-FFFF00?style=flat-square&logoColor=black"/>
+</td>
+<td bgcolor="#000000" align="center">
+<a href="https://github.com/dalavaivaishnavi/Serverless-Task-Manager">
+<img src="https://img.shields.io/badge/VIEW_REPO-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</td>
+</tr>
+
+<tr>
+<td bgcolor="#000000" align="center">
+<h3>🚗 Autonomous Self-Driving Car IT System</h3>
+</td>
+<td bgcolor="#111111">
+An intelligent system exploring autonomous driving technologies and AI-based decision-making.
+
+<br/><br/>
+<img src="https://img.shields.io/badge/Python-FFD700?style=flat-square&logo=python&logoColor=black"/>
+<img src="https://img.shields.io/badge/AI%2FML-FFC000?style=flat-square&logoColor=black"/>
+</td>
+<td bgcolor="#000000" align="center">
+<a href="https://github.com/dalavaivaishnavi/Autonomous-Self-Driving-Car-IT-System">
+<img src="https://img.shields.io/badge/VIEW_REPO-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</td>
+</tr>
+
+<tr>
+<td bgcolor="#000000" align="center">
+<h3>💰 Expense Tracker</h3>
+</td>
+<td bgcolor="#111111">
+A personal finance management application for tracking expenses and organizing monthly financial records.
+
+<br/><br/>
+<img src="https://img.shields.io/badge/HTML-FFD700?style=flat-square&logo=html5&logoColor=black"/>
+<img src="https://img.shields.io/badge/CSS-FFC000?style=flat-square&logo=css3&logoColor=black"/>
+<img src="https://img.shields.io/badge/JavaScript-FFFF00?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Supabase-FFD700?style=flat-square&logo=supabase&logoColor=black"/>
+</td>
+<td bgcolor="#000000" align="center">
+<a href="https://github.com/dalavaivaishnavi/Expense-Tracker">
+<img src="https://img.shields.io/badge/VIEW_REPO-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</td>
+</tr>
+
+</table>
+
+</div>
 
 ---
 
-### 🏆 Hackathons Participated
+<!-- =============== ACHIEVEMENTS =============== -->
 
-- 🌌 **NASA Space Apps Challenge 2026** — 24-hour hackathon (Team Pale Blue Voyagers).
-- ⚛️ **Quantum AI Hackathon (Hack India)** — Achieved **Top 30**.
-- 💡 **IBM BOB 2.0 Hackathon** — Participant.
-- 🇮🇳 **Smart India Hackathon** — Participant.
+## 🏆 HACKATHONS & ACHIEVEMENTS
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/NASA_SPACE_APPS_CHALLENGE-FFD700?style=for-the-badge&logo=nasa&logoColor=black"/>
+<img src="https://img.shields.io/badge/TOP_30_QUANTUM_AI_HACKATHON-FFC000?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/IBM_BOB_2.0-FFFF00?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON-FFD700?style=for-the-badge&logoColor=black"/>
+
+</div>
+
+- 🌌 NASA Space Apps Challenge 2026 — Participated in a 24-hour hackathon with Team Pale Blue Voyagers.
+- ⚛️ Quantum AI Hackathon, Hack India — Top 30 achievement.
+- 💡 IBM BOB 2.0 Hackathon.
+- 🇮🇳 Smart India Hackathon.
 
 ---
 
-### 💼 Internships & Experience
+<!-- =============== EXPERIENCE =============== -->
 
-**🚀 InAmigos Foundation** | *Web Development Intern*
+## 💼 INTERNSHIPS & EXPERIENCE
+
+### 🚀 InAmigos Foundation
+**Web Development Intern**
+
 - Worked on NGO awareness and web development tasks.
 - Contributed to website-related activities and organizational improvement ideas.
 
-**☁️ ServiceNow Virtual Internship**
+### ☁️ ServiceNow Virtual Internship
+
 - Explored ServiceNow Administration, Incident Management and Knowledge Management.
 - Learned Platform Analytics and workflow concepts.
-- Completed ServiceNow Administration Fundamentals and Zurich Micro-Certification.
+- Completed ServiceNow Administration Fundamentals and Welcome to ServiceNow learning courses, including the Zurich Micro-Certification.
 
 ---
 
-### 📈 GitHub Galaxy Stats & Activity
+<!-- =============== GITHUB STATS =============== -->
+
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<!-- CONTRIBUTION GRAPH -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dalavaivaishnavi&bg_color=0d0d0f&color=c084fc&line=8b5cf6&point=e9d5ff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dalavaivaishnavi&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=FFD700&icon_color=FFC000&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dalavaivaishnavi&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FFD700&text_color=FFFFFF"/>
 
 <br/><br/>
 
-<!-- STATS AND STREAK -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dalavaivaishnavi&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d0d0f&title_color=c084fc&icon_color=8b5cf6&text_color=e9d5ff" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=dalavaivaishnavi&theme=midnight-purple&hide_border=true&background=0d0d0f&ring=c084fc&fire=8b5cf6&currStreakLabel=e9d5ff" />
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=dalavaivaishnavi&theme=dark&hide_border=true&background=000000&ring=FFD700&fire=FFC000&currStreakLabel=FFD700&sideLabels=FFFFFF&dates=AAAAAA"/>
 
 </div>
 
 ---
 
+<!-- =============== CONNECT =============== -->
+
+## 🌐 CONNECT WITH ME
+
 <div align="center">
 
-### 🌐 Connect With Me
-
 <a href="https://github.com/dalavaivaishnavi">
-  <img src="https://img.shields.io/badge/GitHub-dalavaivaishnavi-10002B?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFD700"/>
 </a>
+
 <a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-Dalavai_Vaishnavi-240046?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-FFD700?style=for-the-badge&logo=linkedin&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-💌 **Always open to collaborations, learning, and building amazing things!**
+**💌 Always open to collaborations, learning and building amazing things!**
 
 <br/>
 
-*"We are all made of stardust, and I write my story one line of code at a time."* ✨
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:FFC000,100:FFFF00&height=130&section=footer"/>
 
-<br/>
-
-<!-- NEON FOOTER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:4c1d95,100:c084fc&height=100&section=footer" width="100%"/>
+### ✨ CODE • CREATE • INNOVATE • REPEAT ✨
 
 </div>
