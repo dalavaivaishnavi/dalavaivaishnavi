@@ -51,69 +51,14 @@ Currently diving deep into **Generative AI**, **Quantum Computing**, and **Web D
 
 ### 🚀 Top 4 Featured Projects
 
-<table style="border-collapse: collapse; border: none; width: 100%;">
-  <tr>
-    <td width="48%" valign="top" style="padding: 15px; background-color: #0d0d0f; border: 1px solid #4c1d95; border-radius: 10px;">
-      <h4>⚛️ EV Quantum Charging Optimizer</h4>
-      <p style="color: #a78bfa; font-size: 11px; font-weight: bold; margin-top: -10px;">PYTHON · QUANTUM AI · QAOA</p>
-      <p style="font-size: 13px; color: #d1d5db;">AI-powered EV charging optimization using load forecasting, QUBO and QAOA to improve charging schedules.</p>
-      <div style="margin-bottom: 15px;">
-        <img src="https://img.shields.io/badge/PYTHON-3b0764?style=flat-square" />
-        <img src="https://img.shields.io/badge/QUANTUM-4c1d95?style=flat-square" />
-      </div>
-      <a href="https://github.com/dalavaivaishnavi/EV-Quantum-Charging-Optimizer">
-        <img src="https://img.shields.io/badge/View_repository-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-    </td>
-    
-    <td width="4%"></td>
+| Project | Tech Stack | Repository Link |
+| :--- | :--- | :---: |
+| **⚛️ EV Quantum Charging Optimizer** | Python · Quantum AI · QAOA | [<img src="https://img.shields.io/badge/View_Repo-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/dalavaivaishnavi/EV-Quantum-Charging-Optimizer) |
+| **🔔 Job Alert Bot** | Python · Automation | [<img src="https://img.shields.io/badge/View_Repo-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/dalavaivaishnavi/Job-Alert-Bot) |
+| **☁️ Serverless Task Manager** | AWS · Lambda · DynamoDB | [<img src="https://img.shields.io/badge/View_Repo-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/dalavaivaishnavi/Serverless-Task-Manager) |
+| **🚗 Autonomous Self-Driving Car** | Python · AI/ML | [<img src="https://img.shields.io/badge/View_Repo-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/dalavaivaishnavi/Autonomous-Self-Driving-Car-IT-System) |
 
-    <td width="48%" valign="top" style="padding: 15px; background-color: #0d0d0f; border: 1px solid #4c1d95; border-radius: 10px;">
-      <h4>🔔 Job Alert Bot</h4>
-      <p style="color: #a78bfa; font-size: 11px; font-weight: bold; margin-top: -10px;">PYTHON · AUTOMATION</p>
-      <p style="font-size: 13px; color: #d1d5db;">An automated job notification system designed to help users discover relevant job opportunities efficiently.</p>
-      <div style="margin-bottom: 15px;">
-        <img src="https://img.shields.io/badge/PYTHON-3b0764?style=flat-square" />
-        <img src="https://img.shields.io/badge/AUTOMATION-4c1d95?style=flat-square" />
-      </div>
-      <a href="https://github.com/dalavaivaishnavi/Job-Alert-Bot">
-        <img src="https://img.shields.io/badge/View_repository-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-  
-  <tr><td colspan="3" height="15"></td></tr>
-  
-  <tr>
-    <td width="48%" valign="top" style="padding: 15px; background-color: #0d0d0f; border: 1px solid #4c1d95; border-radius: 10px;">
-      <h4>☁️ Serverless Task Manager</h4>
-      <p style="color: #a78bfa; font-size: 11px; font-weight: bold; margin-top: -10px;">AWS · LAMBDA · DYNAMODB</p>
-      <p style="font-size: 13px; color: #d1d5db;">A serverless task management application built to manage tasks efficiently using AWS cloud services.</p>
-      <div style="margin-bottom: 15px;">
-        <img src="https://img.shields.io/badge/AWS-3b0764?style=flat-square" />
-        <img src="https://img.shields.io/badge/SERVERLESS-4c1d95?style=flat-square" />
-      </div>
-      <a href="https://github.com/dalavaivaishnavi/Serverless-Task-Manager">
-        <img src="https://img.shields.io/badge/View_repository-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-    </td>
-
-    <td width="4%"></td>
-
-    <td width="48%" valign="top" style="padding: 15px; background-color: #0d0d0f; border: 1px solid #4c1d95; border-radius: 10px;">
-      <h4>🚗 Autonomous Self-Driving Car</h4>
-      <p style="color: #a78bfa; font-size: 11px; font-weight: bold; margin-top: -10px;">PYTHON · AI/ML</p>
-      <p style="font-size: 13px; color: #d1d5db;">An intelligent system exploring autonomous driving technologies and AI-based decision-making.</p>
-      <div style="margin-bottom: 15px;">
-        <img src="https://img.shields.io/badge/PYTHON-3b0764?style=flat-square" />
-        <img src="https://img.shields.io/badge/AI%2FML-4c1d95?style=flat-square" />
-      </div>
-      <a href="https://github.com/dalavaivaishnavi/Autonomous-Self-Driving-Car-IT-System">
-        <img src="https://img.shields.io/badge/View_repository-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-</table>
+<br/>
 
 ---
 
@@ -136,6 +81,23 @@ Currently diving deep into **Generative AI**, **Quantum Computing**, and **Web D
 - Explored ServiceNow Administration, Incident Management and Knowledge Management.
 - Learned Platform Analytics and workflow concepts.
 - Completed ServiceNow Administration Fundamentals and Zurich Micro-Certification.
+
+---
+
+### 📈 GitHub Galaxy Stats & Activity
+
+<div align="center">
+
+<!-- CONTRIBUTION GRAPH -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dalavaivaishnavi&bg_color=0d0d0f&color=c084fc&line=8b5cf6&point=e9d5ff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+
+<br/><br/>
+
+<!-- STATS AND STREAK -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dalavaivaishnavi&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d0d0f&title_color=c084fc&icon_color=8b5cf6&text_color=e9d5ff" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=dalavaivaishnavi&theme=midnight-purple&hide_border=true&background=0d0d0f&ring=c084fc&fire=8b5cf6&currStreakLabel=e9d5ff" />
+
+</div>
 
 ---
 
