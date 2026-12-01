@@ -2,11 +2,12 @@
 
 <div align="center">
 
-<!-- PURE CSS HEADER (Cannot break) -->
-<div style="background: linear-gradient(90deg, #000000 0%, #FFC000 50%, #FFFF00 100%); padding: 40px 20px; border-radius: 10px; text-align: center; border: 2px solid #FFD700;">
-  <h1 style="color: #000000; margin: 0; font-size: 3.5em; font-family: 'Orbitron', sans-serif; letter-spacing: 3px;">VAISHNAVI</h1>
-  <p style="color: #222222; margin-top: 10px; font-size: 1.1em; font-weight: bold; letter-spacing: 2px;">AI & ML STUDENT | DEVELOPER | DREAMER</p>
-</div>
+<!-- YELLOW & BLACK WAVING HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:FFD700,100:000000&height=220&section=header&text=VAISHNAVI&fontSize=65&fontColor=FFFF00&animation=twinkling&fontAlignY=35&desc=AI%20%26%20ML%20STUDENT%20%7C%20DEVELOPER%20%7C%20DREAMER&descAlignY=55&descSize=18&descColor=FFFFFF" width="100%" alt="Header" />
+
+<!-- HTML FALLBACK (If the image above ever fails, this glowing text will show) -->
+<h1 align="center" style="color: #FFD700; text-shadow: 0 0 15px #FFD700, 0 0 30px #FFC000;">✦ VAISHNAVI ✦</h1>
+<h3 align="center" style="color: #FFFFFF; letter-spacing: 2px;">AI & ML STUDENT | DEVELOPER | DREAMER</h3>
 
 <br/>
 
@@ -89,14 +90,14 @@ I'm an Artificial Intelligence and Machine Learning undergraduate at **CMR Insti
 
 <table width="100%">
 <tr>
-<th bgcolor="#FFD700" style="color: #000000;">PROJECT</th>
-<th bgcolor="#FFD700" style="color: #000000;">DESCRIPTION & TECHNOLOGIES</th>
-<th bgcolor="#FFD700" style="color: #000000;">REPOSITORY</th>
+<th bgcolor="#FFD700" style="color: #000000; font-size: 16px;">PROJECT</th>
+<th bgcolor="#FFD700" style="color: #000000; font-size: 16px;">DESCRIPTION & TECHNOLOGIES</th>
+<th bgcolor="#FFD700" style="color: #000000; font-size: 16px;">REPOSITORY</th>
 </tr>
 
 <tr>
 <td bgcolor="#000000" align="center">
-<h3>⚛️ EV Quantum Charging Optimizer</h3>
+<h3 style="color: #FFD700;">⚛️ EV Quantum Charging Optimizer</h3>
 </td>
 <td bgcolor="#111111" style="color: #FFFFFF;">
 AI-powered EV charging optimization using load forecasting, QUBO and QAOA to improve charging schedules.
@@ -115,7 +116,7 @@ AI-powered EV charging optimization using load forecasting, QUBO and QAOA to imp
 
 <tr>
 <td bgcolor="#000000" align="center">
-<h3>🔔 Job Alert Bot</h3>
+<h3 style="color: #FFD700;">🔔 Job Alert Bot</h3>
 </td>
 <td bgcolor="#111111" style="color: #FFFFFF;">
 An automated job notification system designed to help users discover relevant job opportunities.
@@ -133,7 +134,7 @@ An automated job notification system designed to help users discover relevant jo
 
 <tr>
 <td bgcolor="#000000" align="center">
-<h3>☁️ Serverless Task Manager</h3>
+<h3 style="color: #FFD700;">☁️ Serverless Task Manager</h3>
 </td>
 <td bgcolor="#111111" style="color: #FFFFFF;">
 A serverless task management application built to manage tasks efficiently using AWS cloud services.
@@ -152,7 +153,7 @@ A serverless task management application built to manage tasks efficiently using
 
 <tr>
 <td bgcolor="#000000" align="center">
-<h3>🚗 Autonomous Self-Driving Car IT System</h3>
+<h3 style="color: #FFD700;">🚗 Autonomous Self-Driving Car IT System</h3>
 </td>
 <td bgcolor="#111111" style="color: #FFFFFF;">
 An intelligent system exploring autonomous driving technologies and AI-based decision-making.
@@ -170,7 +171,7 @@ An intelligent system exploring autonomous driving technologies and AI-based dec
 
 <tr>
 <td bgcolor="#000000" align="center">
-<h3>💰 Expense Tracker</h3>
+<h3 style="color: #FFD700;">💰 Expense Tracker</h3>
 </td>
 <td bgcolor="#111111" style="color: #FFFFFF;">
 A personal finance management application for tracking expenses and organizing monthly financial records.
@@ -244,7 +245,6 @@ A personal finance management application for tracking expenses and organizing m
 
 <br/><br/>
 
-<!-- UPDATED STREAK STATS (Heroku link was broken, using new domain) -->
 <img width="90%" src="https://streak-stats.demolab.com/?user=dalavaivaishnavi&theme=dark&hide_border=true&background=000000&ring=FFD700&fire=FFC000&currStreakLabel=FFD700&sideLabels=FFFFFF&dates=AAAAAA"/>
 
 </div>
@@ -271,9 +271,8 @@ A personal finance management application for tracking expenses and organizing m
 
 <br/>
 
-<!-- PURE CSS FOOTER -->
-<div style="background: linear-gradient(90deg, #FFFF00 0%, #FFC000 50%, #000000 100%); padding: 15px 20px; border-radius: 10px; text-align: center; border: 2px solid #FFD700; margin-top: 20px;">
-  <h3 style="color: #000000; margin: 0; font-family: 'Orbitron', sans-serif; letter-spacing: 2px;">✨ CODE • CREATE • INNOVATE • REPEAT ✨</h3>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:FFD700,100:000000&height=130&section=footer"/>
+
+### ✨ CODE • CREATE • INNOVATE • REPEAT ✨
 
 </div>
