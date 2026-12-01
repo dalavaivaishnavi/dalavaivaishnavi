@@ -1,17 +1,17 @@
 <!-- ================================================= -->
-<!--             VAISHNAVI - MODERN NEON README        -->
+<!--             VAISHNAVI - FINAL README              -->
 <!-- ================================================= -->
 
 <!-- CUSTOM CSS GRADIENT HEADER (No external images, will NEVER break) -->
 <div style="background: linear-gradient(135deg, #09090b 0%, #1c0d2b 50%, #4c1d95 100%); padding: 40px 20px; border-radius: 10px; text-align: center; border: 1px solid #4c1d95;">
   <h1 style="color: #e9d5ff; margin: 0; font-size: 3em; font-family: sans-serif;">Dalavai Vaishnavi</h1>
-  <p style="color: #c084fc; margin-top: 10px; font-size: 1.2em; letter-spacing: 2px;">AIML UNDERGRADUATE &bull; DEVELOPER &bull; DREAMER</p>
+  <p style="color: #c084fc; margin-top: 10px; font-size: 1.1em; letter-spacing: 2px;">AIML UNDERGRADUATE &bull; DEVELOPER &bull; DREAMER</p>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence%20%26%20ML-8b5cf6?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence%20%26%20ML-8b5cf6?style=flat-square" />
   <img src="https://img.shields.io/badge/Mindset-Code%20%2B%20Build%20%2B%20Learn-c084fc?style=flat-square" />
 </div>
 
@@ -127,6 +127,27 @@ Outside coding, my experience in hackathons (like NASA Space Apps and Quantum AI
         <img src="https://img.shields.io/badge/View_repository-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />
       </a>
     </td>
+  </tr>
+  
+  <tr><td colspan="3" height="15"></td></tr>
+  
+  <tr>
+    <td width="48%" valign="top" style="padding: 15px; background-color: #0d0d0f; border: 1px solid #4c1d95; border-radius: 10px;">
+      <h4>💰 Expense Tracker</h4>
+      <p style="color: #a78bfa; font-size: 11px; font-weight: bold; margin-top: -10px;">HTML · CSS · JS · SUPABASE</p>
+      <p style="font-size: 13px; color: #d1d5db;">A personal finance management application for tracking expenses and organizing monthly financial records.</p>
+      <div style="margin-bottom: 15px;">
+        <img src="https://img.shields.io/badge/HTML-3b0764?style=flat-square" />
+        <img src="https://img.shields.io/badge/JS-4c1d95?style=flat-square" />
+        <img src="https://img.shields.io/badge/SUPABASE-5b21b6?style=flat-square" />
+      </div>
+      <a href="https://github.com/dalavaivaishnavi/Expense-Tracker">
+        <img src="https://img.shields.io/badge/View_repository-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+    
+    <td width="4%"></td>
+    <td width="48%"></td>
   </tr>
 </table>
 
