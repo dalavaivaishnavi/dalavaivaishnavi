@@ -2,7 +2,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:FFC000,100:FFFF00&height=220&section=header&text=VAISHNAVI&fontSize=65&fontColor=000000&animation=twinkling&fontAlignY=38&desc=AI%20%26%20ML%20STUDENT%20%7C%20DEVELOPER%20%7C%20DREAMER&descAlignY=58&descSize=17&descColor=000000" width="100%"/>
+<!-- PURE CSS HEADER (Cannot break) -->
+<div style="background: linear-gradient(90deg, #000000 0%, #FFC000 50%, #FFFF00 100%); padding: 40px 20px; border-radius: 10px; text-align: center; border: 2px solid #FFD700;">
+  <h1 style="color: #000000; margin: 0; font-size: 3.5em; font-family: 'Orbitron', sans-serif; letter-spacing: 3px;">VAISHNAVI</h1>
+  <p style="color: #222222; margin-top: 10px; font-size: 1.1em; font-weight: bold; letter-spacing: 2px;">AI & ML STUDENT | DEVELOPER | DREAMER</p>
+</div>
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=19&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Universe+%F0%9F%8C%8C;Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Ideas+Into+Reality+%F0%9F%9A%80;Code+Create+Innovate+Repeat+%E2%9C%A8"/>
 
@@ -92,7 +98,7 @@ I'm an Artificial Intelligence and Machine Learning undergraduate at **CMR Insti
 <td bgcolor="#000000" align="center">
 <h3>⚛️ EV Quantum Charging Optimizer</h3>
 </td>
-<td bgcolor="#111111">
+<td bgcolor="#111111" style="color: #FFFFFF;">
 AI-powered EV charging optimization using load forecasting, QUBO and QAOA to improve charging schedules.
 
 <br/><br/>
@@ -111,7 +117,7 @@ AI-powered EV charging optimization using load forecasting, QUBO and QAOA to imp
 <td bgcolor="#000000" align="center">
 <h3>🔔 Job Alert Bot</h3>
 </td>
-<td bgcolor="#111111">
+<td bgcolor="#111111" style="color: #FFFFFF;">
 An automated job notification system designed to help users discover relevant job opportunities.
 
 <br/><br/>
@@ -129,7 +135,7 @@ An automated job notification system designed to help users discover relevant jo
 <td bgcolor="#000000" align="center">
 <h3>☁️ Serverless Task Manager</h3>
 </td>
-<td bgcolor="#111111">
+<td bgcolor="#111111" style="color: #FFFFFF;">
 A serverless task management application built to manage tasks efficiently using AWS cloud services.
 
 <br/><br/>
@@ -148,7 +154,7 @@ A serverless task management application built to manage tasks efficiently using
 <td bgcolor="#000000" align="center">
 <h3>🚗 Autonomous Self-Driving Car IT System</h3>
 </td>
-<td bgcolor="#111111">
+<td bgcolor="#111111" style="color: #FFFFFF;">
 An intelligent system exploring autonomous driving technologies and AI-based decision-making.
 
 <br/><br/>
@@ -166,7 +172,7 @@ An intelligent system exploring autonomous driving technologies and AI-based dec
 <td bgcolor="#000000" align="center">
 <h3>💰 Expense Tracker</h3>
 </td>
-<td bgcolor="#111111">
+<td bgcolor="#111111" style="color: #FFFFFF;">
 A personal finance management application for tracking expenses and organizing monthly financial records.
 
 <br/><br/>
@@ -238,7 +244,8 @@ A personal finance management application for tracking expenses and organizing m
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=dalavaivaishnavi&theme=dark&hide_border=true&background=000000&ring=FFD700&fire=FFC000&currStreakLabel=FFD700&sideLabels=FFFFFF&dates=AAAAAA"/>
+<!-- UPDATED STREAK STATS (Heroku link was broken, using new domain) -->
+<img width="90%" src="https://streak-stats.demolab.com/?user=dalavaivaishnavi&theme=dark&hide_border=true&background=000000&ring=FFD700&fire=FFC000&currStreakLabel=FFD700&sideLabels=FFFFFF&dates=AAAAAA"/>
 
 </div>
 
@@ -264,8 +271,9 @@ A personal finance management application for tracking expenses and organizing m
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:FFC000,100:FFFF00&height=130&section=footer"/>
-
-### ✨ CODE • CREATE • INNOVATE • REPEAT ✨
+<!-- PURE CSS FOOTER -->
+<div style="background: linear-gradient(90deg, #FFFF00 0%, #FFC000 50%, #000000 100%); padding: 15px 20px; border-radius: 10px; text-align: center; border: 2px solid #FFD700; margin-top: 20px;">
+  <h3 style="color: #000000; margin: 0; font-family: 'Orbitron', sans-serif; letter-spacing: 2px;">✨ CODE • CREATE • INNOVATE • REPEAT ✨</h3>
+</div>
 
 </div>
