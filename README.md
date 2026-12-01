@@ -1,13 +1,8 @@
-<!-- =============== HEADER =============== -->
-
 <div align="center">
 
-<!-- YELLOW & BLACK WAVING HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:FFD700,100:000000&height=220&section=header&text=VAISHNAVI&fontSize=65&fontColor=FFFF00&animation=twinkling&fontAlignY=35&desc=AI%20%26%20ML%20STUDENT%20%7C%20DEVELOPER%20%7C%20DREAMER&descAlignY=55&descSize=18&descColor=FFFFFF" width="100%" alt="Header" />
-
-<!-- HTML FALLBACK (If the image above ever fails, this glowing text will show) -->
-<h1 align="center" style="color: #FFD700; text-shadow: 0 0 15px #FFD700, 0 0 30px #FFC000;">✦ VAISHNAVI ✦</h1>
-<h3 align="center" style="color: #FFFFFF; letter-spacing: 2px;">AI & ML STUDENT | DEVELOPER | DREAMER</h3>
+<!-- PURE HTML GLOWING HEADER (Impossible to break) -->
+<h1 align="center" style="color: #FFD700; font-size: 3.5em; text-shadow: 0 0 10px #FFC000, 0 0 20px #FFD700, 0 0 30px #FFC000; margin-bottom: 0;">⚡ VAISHNAVI ⚡</h1>
+<h3 align="center" style="color: #FFFFFF; letter-spacing: 2px; margin-top: 5px;">AI & ML STUDENT | DEVELOPER | DREAMER</h3>
 
 <br/>
 
@@ -20,8 +15,6 @@
 </div>
 
 ---
-
-<!-- =============== ABOUT ME =============== -->
 
 ## 🌙 ABOUT ME
 
@@ -44,45 +37,53 @@ I'm an Artificial Intelligence and Machine Learning undergraduate at **CMR Insti
 
 ---
 
-<!-- =============== TECH STACK =============== -->
-
 ## 🪐 TECH STACK & TECHNOLOGIES
 
-### 💻 Programming Languages
-
+**💻 Programming Languages**
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css&theme=dark" />
-
+  <img src="https://img.shields.io/badge/Python-FFD700?style=for-the-badge&logo=python&logoColor=black" />
+  <img src="https://img.shields.io/badge/Java-FFC000?style=for-the-badge&logo=openjdk&logoColor=black" />
+  <img src="https://img.shields.io/badge/C++-FFFF00?style=for-the-badge&logo=c%2B%2B&logoColor=black" />
+  <img src="https://img.shields.io/badge/JavaScript-FFD700?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-FFC000?style=for-the-badge&logo=html5&logoColor=black" />
+  <img src="https://img.shields.io/badge/CSS3-FFFF00?style=for-the-badge&logo=css3&logoColor=black" />
 </div>
 
-### ⚙️ Frameworks & Development
+<br/>
 
+**⚙️ Frameworks & Development**
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,flask,tailwind&theme=dark" />
-
+  <img src="https://img.shields.io/badge/React-FFD700?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-FFC000?style=for-the-badge&logo=node.js&logoColor=black" />
+  <img src="https://img.shields.io/badge/Express-FFFF00?style=for-the-badge&logo=express&logoColor=black" />
+  <img src="https://img.shields.io/badge/FastAPI-FFD700?style=for-the-badge&logo=fastapi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Flask-FFC000?style=for-the-badge&logo=flask&logoColor=black" />
 </div>
 
-### 🗄️ Databases & Cloud
+<br/>
 
+**🗄️ Databases & Cloud**
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,firebase,aws&theme=dark" />
-
+  <img src="https://img.shields.io/badge/MySQL-FFD700?style=for-the-badge&logo=mysql&logoColor=black" />
+  <img src="https://img.shields.io/badge/MongoDB-FFC000?style=for-the-badge&logo=mongodb&logoColor=black" />
+  <img src="https://img.shields.io/badge/Supabase-FFFF00?style=for-the-badge&logo=supabase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Firebase-FFD700?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/AWS-FFC000?style=for-the-badge&logo=amazon-aws&logoColor=black" />
 </div>
 
-### 🔧 Developer Tools
+<br/>
 
+**🔧 Developer Tools**
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,arduino,figma&theme=dark" />
-
+  <img src="https://img.shields.io/badge/Git-FFD700?style=for-the-badge&logo=git&logoColor=black" />
+  <img src="https://img.shields.io/badge/GitHub-FFC000?style=for-the-badge&logo=github&logoColor=black" />
+  <img src="https://img.shields.io/badge/VS_Code-FFFF00?style=for-the-badge&logo=visual-studio-code&logoColor=black" />
+  <img src="https://img.shields.io/badge/Postman-FFD700?style=for-the-badge&logo=postman&logoColor=black" />
+  <img src="https://img.shields.io/badge/Arduino-FFC000?style=for-the-badge&logo=arduino&logoColor=black" />
+  <img src="https://img.shields.io/badge/Figma-FFFF00?style=for-the-badge&logo=figma&logoColor=black" />
 </div>
 
 ---
-
-<!-- =============== PROJECTS =============== -->
 
 ## 🚀 FEATURED PROJECTS
 
@@ -90,9 +91,9 @@ I'm an Artificial Intelligence and Machine Learning undergraduate at **CMR Insti
 
 <table width="100%">
 <tr>
-<th bgcolor="#FFD700" style="color: #000000; font-size: 16px;">PROJECT</th>
-<th bgcolor="#FFD700" style="color: #000000; font-size: 16px;">DESCRIPTION & TECHNOLOGIES</th>
-<th bgcolor="#FFD700" style="color: #000000; font-size: 16px;">REPOSITORY</th>
+<th bgcolor="#FFD700" style="color: #000000;">PROJECT</th>
+<th bgcolor="#FFD700" style="color: #000000;">DESCRIPTION & TECHNOLOGIES</th>
+<th bgcolor="#FFD700" style="color: #000000;">REPOSITORY</th>
 </tr>
 
 <tr>
@@ -101,7 +102,6 @@ I'm an Artificial Intelligence and Machine Learning undergraduate at **CMR Insti
 </td>
 <td bgcolor="#111111" style="color: #FFFFFF;">
 AI-powered EV charging optimization using load forecasting, QUBO and QAOA to improve charging schedules.
-
 <br/><br/>
 <img src="https://img.shields.io/badge/Python-FFD700?style=flat-square&logo=python&logoColor=black"/>
 <img src="https://img.shields.io/badge/Quantum_AI-FFC000?style=flat-square&logoColor=black"/>
@@ -120,7 +120,6 @@ AI-powered EV charging optimization using load forecasting, QUBO and QAOA to imp
 </td>
 <td bgcolor="#111111" style="color: #FFFFFF;">
 An automated job notification system designed to help users discover relevant job opportunities.
-
 <br/><br/>
 <img src="https://img.shields.io/badge/Python-FFD700?style=flat-square&logo=python&logoColor=black"/>
 <img src="https://img.shields.io/badge/Automation-FFC000?style=flat-square&logoColor=black"/>
@@ -138,9 +137,8 @@ An automated job notification system designed to help users discover relevant jo
 </td>
 <td bgcolor="#111111" style="color: #FFFFFF;">
 A serverless task management application built to manage tasks efficiently using AWS cloud services.
-
 <br/><br/>
-<img src="https://img.shields.io/badge/AWS-FFD700?style=flat-square&logo=amazonaws&logoColor=black"/>
+<img src="https://img.shields.io/badge/AWS-FFD700?style=flat-square&logo=amazon-aws&logoColor=black"/>
 <img src="https://img.shields.io/badge/Lambda-FFC000?style=flat-square&logoColor=black"/>
 <img src="https://img.shields.io/badge/DynamoDB-FFFF00?style=flat-square&logoColor=black"/>
 </td>
@@ -153,11 +151,10 @@ A serverless task management application built to manage tasks efficiently using
 
 <tr>
 <td bgcolor="#000000" align="center">
-<h3 style="color: #FFD700;">🚗 Autonomous Self-Driving Car IT System</h3>
+<h3 style="color: #FFD700;">🚗 Autonomous Car IT System</h3>
 </td>
 <td bgcolor="#111111" style="color: #FFFFFF;">
 An intelligent system exploring autonomous driving technologies and AI-based decision-making.
-
 <br/><br/>
 <img src="https://img.shields.io/badge/Python-FFD700?style=flat-square&logo=python&logoColor=black"/>
 <img src="https://img.shields.io/badge/AI%2FML-FFC000?style=flat-square&logoColor=black"/>
@@ -175,7 +172,6 @@ An intelligent system exploring autonomous driving technologies and AI-based dec
 </td>
 <td bgcolor="#111111" style="color: #FFFFFF;">
 A personal finance management application for tracking expenses and organizing monthly financial records.
-
 <br/><br/>
 <img src="https://img.shields.io/badge/HTML-FFD700?style=flat-square&logo=html5&logoColor=black"/>
 <img src="https://img.shields.io/badge/CSS-FFC000?style=flat-square&logo=css3&logoColor=black"/>
@@ -195,63 +191,48 @@ A personal finance management application for tracking expenses and organizing m
 
 ---
 
-<!-- =============== ACHIEVEMENTS =============== -->
-
 ## 🏆 HACKATHONS & ACHIEVEMENTS
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/NASA_SPACE_APPS_CHALLENGE-FFD700?style=for-the-badge&logo=nasa&logoColor=black"/>
-<img src="https://img.shields.io/badge/TOP_30_QUANTUM_AI_HACKATHON-FFC000?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/TOP_30_QUANTUM_AI-FFC000?style=for-the-badge&logoColor=black"/>
 <img src="https://img.shields.io/badge/IBM_BOB_2.0-FFFF00?style=for-the-badge&logoColor=black"/>
 <img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON-FFD700?style=for-the-badge&logoColor=black"/>
 
 </div>
 
-- 🌌 NASA Space Apps Challenge 2026 — Participated in a 24-hour hackathon with Team Pale Blue Voyagers.
-- ⚛️ Quantum AI Hackathon, Hack India — Top 30 achievement.
-- 💡 IBM BOB 2.0 Hackathon.
-- 🇮🇳 Smart India Hackathon.
+- 🌌 **NASA Space Apps Challenge 2026** — Participated in a 24-hour hackathon with Team Pale Blue Voyagers.
+- ⚛️ **Quantum AI Hackathon, Hack India** — Top 30 achievement.
+- 💡 **IBM BOB 2.0 Hackathon.**
+- 🇮🇳 **Smart India Hackathon.**
 
 ---
-
-<!-- =============== EXPERIENCE =============== -->
 
 ## 💼 INTERNSHIPS & EXPERIENCE
 
 ### 🚀 InAmigos Foundation
 **Web Development Intern**
-
 - Worked on NGO awareness and web development tasks.
 - Contributed to website-related activities and organizational improvement ideas.
 
 ### ☁️ ServiceNow Virtual Internship
-
 - Explored ServiceNow Administration, Incident Management and Knowledge Management.
 - Learned Platform Analytics and workflow concepts.
 - Completed ServiceNow Administration Fundamentals and Welcome to ServiceNow learning courses, including the Zurich Micro-Certification.
 
 ---
 
-<!-- =============== GITHUB STATS =============== -->
-
 ## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dalavaivaishnavi&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=FFD700&icon_color=FFC000&text_color=FFFFFF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dalavaivaishnavi&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FFD700&text_color=FFFFFF"/>
-
-<br/><br/>
-
+<!-- Safe Streak Stats - Hosted on demolab, not Vercel -->
 <img width="90%" src="https://streak-stats.demolab.com/?user=dalavaivaishnavi&theme=dark&hide_border=true&background=000000&ring=FFD700&fire=FFC000&currStreakLabel=FFD700&sideLabels=FFFFFF&dates=AAAAAA"/>
 
 </div>
 
 ---
-
-<!-- =============== CONNECT =============== -->
 
 ## 🌐 CONNECT WITH ME
 
@@ -270,8 +251,6 @@ A personal finance management application for tracking expenses and organizing m
 **💌 Always open to collaborations, learning and building amazing things!**
 
 <br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:FFD700,100:000000&height=130&section=footer"/>
 
 ### ✨ CODE • CREATE • INNOVATE • REPEAT ✨
 
