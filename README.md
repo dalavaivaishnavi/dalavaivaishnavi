@@ -1,36 +1,42 @@
-<!-- =============== GALAXY HEADER =============== -->
+<!-- ================================================= -->
+<!--             VAISHNAVI - GALAXY README             -->
+<!-- ================================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,20:10002B,45:3C096C,70:7B2CBF,100:C77DFF&height=250&section=header&text=VAISHNAVI&fontSize=75&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=AI%20%26%20ML%20STUDENT%20%7C%20DEVELOPER%20%7C%20DREAMER&descAlignY=60&descSize=17" width="100%"/>
+<!-- GALAXY HEADER -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,25:240046,50:5A189A,75:9D4EDD,100:E0AAFF&height=250&section=header&text=VAISHNAVI&fontSize=75&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=AI%20%26%20ML%20STUDENT%20%7C%20DEVELOPER%20%7C%20DREAMER&descAlignY=60&descSize=17" width="100%" alt="VAISHNAVI Purple Galaxy Header"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=750&lines=Welcome+to+my+Galaxy+%F0%9F%8C%8C;Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Ideas+Into+Reality+%F0%9F%9A%80;Dream+Big.+Code+Bigger.+%E2%9C%A8;Lost+in+Space%2C+Found+in+Code+%F0%9F%92%9C"/>
+<!-- ANIMATED INTRO -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=750&lines=Welcome+to+my+Galaxy+%F0%9F%8C%8C;Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Ideas+Into+Reality+%F0%9F%9A%80;Dream+Big.+Code+Bigger.+%E2%9C%A8;Code+Create+Innovate+Repeat"/>
 
 <br/><br/>
 
 **✦ A LITTLE STAR IN A UNIVERSE OF POSSIBILITIES ✦**
 
-🌌 `CODE` &nbsp; ✦ &nbsp; `CREATE` &nbsp; ✦ &nbsp; `INNOVATE`
-
 <br/>
 
 <img src="https://img.shields.io/badge/EXPLORING-AI%20%26%20ML-7B2CBF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BUILDING-NEW%20IDEAS-C77DFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BASED%20IN-INDIA-5A189A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BUILDING-NEW%20IDEAS-9D4EDD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20GROWING-C77DFF?style=for-the-badge"/>
 
 </div>
 
 ---
 
-<!-- =============== ABOUT ME =============== -->
+<!-- ABOUT ME -->
 
 <h2 align="center">🌙 ABOUT ME</h2>
 
-<img align="right" width="230" src="https://media.giphy.com/media/3o7qE1YN7aBOFPRw8E/giphy.gif"/>
+<div align="center">
 
-Hey there! I'm **Dalavai Vaishnavi** ✨
+### Hey there! I'm Dalavai Vaishnavi ✨
+
+</div>
 
 An Artificial Intelligence and Machine Learning undergraduate at **CMR Institute of Technology**, passionate about exploring technology and building meaningful projects.
 
@@ -41,8 +47,6 @@ An Artificial Intelligence and Machine Learning undergraduate at **CMR Institute
 - 🌱 Learning something new every day.
 - ✨ Always curious. Always creating.
 
-<br clear="right"/>
-
 <div align="center">
 
 *"Dream beyond boundaries. Build beyond imagination."* 🌌
@@ -51,7 +55,7 @@ An Artificial Intelligence and Machine Learning undergraduate at **CMR Institute
 
 ---
 
-<!-- =============== TECH STACK =============== -->
+<!-- TECH STACK -->
 
 <h2 align="center">🪐 TECH STACK & TECHNOLOGIES</h2>
 
@@ -89,7 +93,7 @@ An Artificial Intelligence and Machine Learning undergraduate at **CMR Institute
 
 ---
 
-<!-- =============== PROJECTS =============== -->
+<!-- PROJECTS -->
 
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
@@ -97,9 +101,9 @@ An Artificial Intelligence and Machine Learning undergraduate at **CMR Institute
 
 <table width="100%">
 <tr>
-<th bgcolor="#3C096C">🌌 PROJECT</th>
-<th bgcolor="#3C096C">✨ DESCRIPTION & TECHNOLOGIES</th>
-<th bgcolor="#3C096C">🔗 REPOSITORY</th>
+<th bgcolor="#3C096C">PROJECT</th>
+<th bgcolor="#3C096C">DESCRIPTION & TECHNOLOGIES</th>
+<th bgcolor="#3C096C">REPOSITORY</th>
 </tr>
 
 <tr>
@@ -227,15 +231,18 @@ A personal finance management application for tracking expenses and organizing m
 
 ---
 
-<!-- =============== ACHIEVEMENTS =============== -->
+<!-- ACHIEVEMENTS -->
 
 <h2 align="center">🏆 HACKATHONS & ACHIEVEMENTS</h2>
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/NASA_SPACE_APPS_CHALLENGE-5A189A?style=for-the-badge&logo=nasa&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/TOP_30_QUANTUM_AI_HACKATHON-7B2CBF?style=for-the-badge"/>
+
 <img src="https://img.shields.io/badge/IBM_BOB_2.0-9D4EDD?style=for-the-badge"/>
+
 <img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON-C77DFF?style=for-the-badge"/>
 
 </div>
@@ -247,18 +254,18 @@ A personal finance management application for tracking expenses and organizing m
 
 ---
 
-<!-- =============== EXPERIENCE =============== -->
+<!-- EXPERIENCE -->
 
 <h2 align="center">💼 INTERNSHIPS & EXPERIENCE</h2>
 
-<h3>🚀 InAmigos Foundation</h3>
+### 🚀 InAmigos Foundation
 
 **Web Development Intern**
 
 - Worked on NGO awareness and web development tasks.
 - Contributed to website-related activities and organizational improvement ideas.
 
-<h3>☁️ ServiceNow Virtual Internship</h3>
+### ☁️ ServiceNow Virtual Internship
 
 - Explored ServiceNow Administration, Incident Management and Knowledge Management.
 - Learned Platform Analytics and workflow concepts.
@@ -266,7 +273,7 @@ A personal finance management application for tracking expenses and organizing m
 
 ---
 
-<!-- =============== GITHUB STATS =============== -->
+<!-- GITHUB STATS -->
 
 <h2 align="center">📊 GITHUB GALAXY STATISTICS</h2>
 
@@ -288,7 +295,7 @@ A personal finance management application for tracking expenses and organizing m
 
 ---
 
-<!-- =============== CONNECT =============== -->
+<!-- CONNECT -->
 
 <h2 align="center">🌐 CONNECT WITH ME</h2>
 
@@ -306,13 +313,15 @@ A personal finance management application for tracking expenses and organizing m
 
 💌 **Always open to collaborations, learning and building amazing things!**
 
-<br/>
+<br/><br/>
 
 *"We are all made of stardust, and I write my story one line of code at a time."* ✨
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,30:3C096C,60:7B2CBF,100:C77DFF&height=160&section=footer"/>
+<!-- GALAXY FOOTER -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,25:240046,50:5A189A,75:9D4EDD,100:E0AAFF&height=160&section=footer"/>
 
 ### ✨ CODE • CREATE • INNOVATE • REPEAT ✨
 
