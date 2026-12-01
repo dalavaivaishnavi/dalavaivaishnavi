@@ -4,9 +4,13 @@
 
 <div align="center">
 
-<!-- GALAXY HEADER (Fixed: stable purple-black gradient) -->
+<!-- GALAXY HEADER (Fallback HTML - No external image needed) -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:5A189A&height=250&section=header&text=VAISHNAVI&fontSize=75&fontColor=E0AAFF&animation=twinkling&fontAlignY=38&desc=AI%20%26%20ML%20STUDENT%20%7C%20DEVELOPER%20%7C%20DREAMER&descAlignY=60&descSize=17" width="100%" alt="VAISHNAVI Purple Galaxy Header"/>
+<h1 align="center" style="color: #C77DFF; font-size: 4em; margin-bottom: 0; text-shadow: 0 0 20px #9D4EDD;">✦ VAISHNAVI ✦</h1>
+
+<h3 align="center" style="color: #E0AAFF; margin-top: 0; letter-spacing: 2px;">
+  AI & ML STUDENT | DEVELOPER | DREAMER
+</h3>
 
 <br/>
 
@@ -322,10 +326,6 @@ A personal finance management application for tracking expenses and organizing m
 *"We are all made of stardust, and I write my story one line of code at a time."* ✨
 
 <br/>
-
-<!-- GALAXY FOOTER (Fixed: matching purple-black gradient) -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:5A189A&height=120&section=footer" width="100%"/>
 
 ### ✨ CODE • CREATE • INNOVATE • REPEAT ✨
 
