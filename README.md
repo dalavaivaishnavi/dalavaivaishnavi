@@ -4,9 +4,9 @@
 
 <div align="center">
 
-<!-- GALAXY HEADER -->
+<!-- GALAXY HEADER (Fixed: stable purple-black gradient) -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,25:240046,50:5A189A,75:9D4EDD,100:E0AAFF&height=250&section=header&text=VAISHNAVI&fontSize=75&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=AI%20%26%20ML%20STUDENT%20%7C%20DEVELOPER%20%7C%20DREAMER&descAlignY=60&descSize=17" width="100%" alt="VAISHNAVI Purple Galaxy Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:5A189A&height=250&section=header&text=VAISHNAVI&fontSize=75&fontColor=E0AAFF&animation=twinkling&fontAlignY=38&desc=AI%20%26%20ML%20STUDENT%20%7C%20DEVELOPER%20%7C%20DREAMER&descAlignY=60&descSize=17" width="100%" alt="VAISHNAVI Purple Galaxy Header"/>
 
 <br/>
 
@@ -36,9 +36,21 @@
 
 ### Hey there! I'm Dalavai Vaishnavi ✨
 
+> *"Dream beyond boundaries. Build beyond imagination."* 🌌
+
 </div>
 
 An Artificial Intelligence and Machine Learning undergraduate at **CMR Institute of Technology**, passionate about exploring technology and building meaningful projects.
+
+<br/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/🎓_B.E._AI_%26_ML-5A189A?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/⚡_Quantum_Explorer-7B2CBF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/✨_Always_Building-9D4EDD?style=for-the-badge"/>
+
+<br/><br/>
 
 - 🎓 Pursuing B.E. in Artificial Intelligence & Machine Learning.
 - 🤖 Exploring AI, Machine Learning and Generative AI.
@@ -46,10 +58,6 @@ An Artificial Intelligence and Machine Learning undergraduate at **CMR Institute
 - 🚀 Participating in hackathons and exploring emerging technologies.
 - 🌱 Learning something new every day.
 - ✨ Always curious. Always creating.
-
-<div align="center">
-
-*"Dream beyond boundaries. Build beyond imagination."* 🌌
 
 </div>
 
@@ -59,35 +67,29 @@ An Artificial Intelligence and Machine Learning undergraduate at **CMR Institute
 
 <h2 align="center">🪐 TECH STACK & TECHNOLOGIES</h2>
 
-<h3 align="center">💻 Programming Languages</h3>
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css&theme=dark"/>
+**💻 Programming Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css&theme=dark" />
 
-</div>
+<br/><br/>
 
-<h3 align="center">⚙️ Frameworks & Development</h3>
+**⚙️ Frameworks & Development**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,flask,tailwind&theme=dark" />
 
-<div align="center">
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,flask,tailwind&theme=dark"/>
+**🗄️ Databases & Cloud**
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,firebase,aws&theme=dark" />
 
-</div>
+<br/><br/>
 
-<h3 align="center">🗄️ Databases & Cloud</h3>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,firebase,aws&theme=dark"/>
-
-</div>
-
-<h3 align="center">🔧 Developer Tools</h3>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,arduino,figma&theme=dark"/>
+**🔧 Developer Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,arduino,figma&theme=dark" />
 
 </div>
 
@@ -237,20 +239,22 @@ A personal finance management application for tracking expenses and organizing m
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/NASA_SPACE_APPS_CHALLENGE-5A189A?style=for-the-badge&logo=nasa&logoColor=white"/>
+<img src="https://img.shields.io/badge/NASA_SPACE_APPS_2026-Participant-5A189A?style=for-the-badge&logo=nasa&logoColor=white"/>
+<br/>
+<img src="https://img.shields.io/badge/Quantum_AI_Hackathon-TOP_30-7B2CBF?style=for-the-badge"/>
+<br/>
+<img src="https://img.shields.io/badge/IBM_BOB_2.0-Hacker-9D4EDD?style=for-the-badge"/>
+<br/>
+<img src="https://img.shields.io/badge/Smart_India_Hackathon-Participant-C77DFF?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/TOP_30_QUANTUM_AI_HACKATHON-7B2CBF?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/IBM_BOB_2.0-9D4EDD?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON-C77DFF?style=for-the-badge"/>
-
-</div>
+<br/><br/>
 
 - 🌌 **NASA Space Apps Challenge 2026** — Participated in a 24-hour hackathon with Team Pale Blue Voyagers.
 - ⚛️ **Quantum AI Hackathon, Hack India** — Top 30 achievement.
 - 💡 **IBM BOB 2.0 Hackathon.**
 - 🇮🇳 **Smart India Hackathon.**
+
+</div>
 
 ---
 
@@ -279,13 +283,13 @@ A personal finance management application for tracking expenses and organizing m
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dalavaivaishnavi&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=10002B&title_color=C77DFF&icon_color=9D4EDD&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dalavaivaishnavi&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=C77DFF&icon_color=9D4EDD&text_color=FFFFFF"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dalavaivaishnavi&layout=compact&theme=midnight-purple&hide_border=true&bg_color=10002B&title_color=C77DFF&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dalavaivaishnavi&layout=compact&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=C77DFF&text_color=FFFFFF"/>
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=dalavaivaishnavi&theme=midnight-purple&hide_border=true&background=10002B&ring=C77DFF&fire=9D4EDD&currStreakLabel=C77DFF"/>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=dalavaivaishnavi&theme=midnight-purple&hide_border=true&background=000000&ring=C77DFF&fire=9D4EDD&currStreakLabel=C77DFF"/>
 
 <br/><br/>
 
@@ -319,9 +323,9 @@ A personal finance management application for tracking expenses and organizing m
 
 <br/>
 
-<!-- GALAXY FOOTER -->
+<!-- GALAXY FOOTER (Fixed: matching purple-black gradient) -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,25:240046,50:5A189A,75:9D4EDD,100:E0AAFF&height=160&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:5A189A&height=120&section=footer" width="100%"/>
 
 ### ✨ CODE • CREATE • INNOVATE • REPEAT ✨
 
