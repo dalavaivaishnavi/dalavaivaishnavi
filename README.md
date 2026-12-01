@@ -151,23 +151,6 @@ A serverless task management application built to manage tasks efficiently using
 
 <tr>
 <td bgcolor="#000000" align="center">
-<h3 style="color: #FFD700;">🚗 Autonomous Car IT System</h3>
-</td>
-<td bgcolor="#111111" style="color: #FFFFFF;">
-An intelligent system exploring autonomous driving technologies and AI-based decision-making.
-<br/><br/>
-<img src="https://img.shields.io/badge/Python-FFD700?style=flat-square&logo=python&logoColor=black"/>
-<img src="https://img.shields.io/badge/AI%2FML-FFC000?style=flat-square&logoColor=black"/>
-</td>
-<td bgcolor="#000000" align="center">
-<a href="https://github.com/dalavaivaishnavi/Autonomous-Self-Driving-Car-IT-System">
-<img src="https://img.shields.io/badge/VIEW_REPO-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-</td>
-</tr>
-
-<tr>
-<td bgcolor="#000000" align="center">
 <h3 style="color: #FFD700;">💰 Expense Tracker</h3>
 </td>
 <td bgcolor="#111111" style="color: #FFFFFF;">
@@ -227,7 +210,7 @@ A personal finance management application for tracking expenses and organizing m
 
 <div align="center">
 
-<!-- Safe Streak Stats - Hosted on demolab, not Vercel -->
+<!-- Safe Streak Stats - Hosted on demolab -->
 <img width="90%" src="https://streak-stats.demolab.com/?user=dalavaivaishnavi&theme=dark&hide_border=true&background=000000&ring=FFD700&fire=FFC000&currStreakLabel=FFD700&sideLabels=FFFFFF&dates=AAAAAA"/>
 
 </div>
